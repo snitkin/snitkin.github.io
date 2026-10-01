@@ -1,0 +1,21 @@
+research.qmd
+  s_a4c9fe8eac9090::t_a2559e50e62df4 19
+docs/research.html
+  s_a4c9fe8eac9090::t_28fd09649f73d4 155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bbfff41b0c0a76bc9127419d18db22a484717c67",
+  "prompts": {},
+  "sessions": {
+    "s_a4c9fe8eac9090": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f932-ecb0-7840-b284-3720c0c36071",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "Sam Nitkin <samuel.nitkin@gmail.com>"
+    }
+  }
+}
