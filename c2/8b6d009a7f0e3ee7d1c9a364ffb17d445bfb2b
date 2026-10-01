@@ -1,0 +1,19 @@
+docs/search.json
+  s_a4c9fe8eac9090::t_28fd09649f73d4 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c28b6d009a7f0e3ee7d1c9a364ffb17d445bfb2b",
+  "prompts": {},
+  "sessions": {
+    "s_a4c9fe8eac9090": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f932-ecb0-7840-b284-3720c0c36071",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "Sam Nitkin <samuel.nitkin@gmail.com>"
+    }
+  }
+}
