@@ -1,0 +1,21 @@
+docs/cv.html
+  s_57c96b263d1cd9::t_c5cc2837b19a25 124
+cv.qmd
+  s_57c96b263d1cd9::t_c5cc2837b19a25 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3f79bfc83a6e1af763cca44b2a9373850afe35cc",
+  "prompts": {},
+  "sessions": {
+    "s_57c96b263d1cd9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a266af-2c19-75c3-bf93-18a58667688c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Sam Nitkin <samuel.nitkin@gmail.com>"
+    }
+  }
+}
