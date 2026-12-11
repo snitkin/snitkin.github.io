@@ -1,17 +1,20 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - files/nitkin_cv.pdf
 
 website:
   title: "Samuel Nitkin"
+  search: false
   navbar:
     right:
       - text: Home
         href: index.qmd
-      - text: CV
-        href: cv.qmd
       - text: Research
         href: research.qmd
+      - text: CV
+        href: cv.qmd
 
 
 format:
