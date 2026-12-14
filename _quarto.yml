@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  pre-render: pdftoppm -r 150 -png files/nitkin_cv.pdf files/nitkin_cv-page
   resources:
     - files/nitkin_cv.pdf
 

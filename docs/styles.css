@@ -158,6 +158,59 @@ main h2 {
   border: 1px solid var(--site-line);
 }
 
+.cv-mobile {
+  display: none;
+}
+
+@media (max-width: 991.98px) {
+  .navbar .navbar-toggler {
+    order: 4;
+    margin: 0 0 0 auto;
+    min-width: 44px;
+    min-height: 44px;
+    color: var(--site-ink);
+    background-color: var(--site-card);
+    border-radius: .5rem;
+  }
+
+  .navbar .navbar-toggler-icon {
+    background-image: none;
+    width: 1.35rem;
+    height: 1rem;
+    border-block: 2px solid currentColor;
+    position: relative;
+  }
+
+  .navbar .navbar-toggler-icon::after {
+    content: "";
+    position: absolute;
+    inset: calc(50% - 1px) 0 auto;
+    border-top: 2px solid currentColor;
+  }
+
+  .navbar .navbar-collapse .navbar-nav {
+    align-items: flex-end;
+    text-align: right;
+  }
+}
+
+@media (max-width: 991.98px), (hover: none) and (pointer: coarse) {
+  .cv-embed {
+    display: none;
+  }
+
+  .cv-mobile {
+    display: block;
+  }
+
+  .cv-mobile img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--site-line);
+  }
+}
+
 h2 {
   border-color: var(--site-line);
   margin-top: 2rem;
