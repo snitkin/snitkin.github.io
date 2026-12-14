@@ -1,0 +1,32 @@
+docs/styles.css
+  s_57c96b263d1cd9::t_d17d5632cfb06a 161-213
+docs/cv.html
+  s_57c96b263d1cd9::t_d17d5632cfb06a 123,125,128
+  s_57c96b263d1cd9::t_4d4fa9a6dfd2a9 126-127
+_quarto.yml
+  s_57c96b263d1cd9::t_23b1619c38691c 4
+cv.qmd
+  s_57c96b263d1cd9::t_23b1619c38691c 5-7,9,11
+  s_57c96b263d1cd9::t_4d4fa9a6dfd2a9 8,10
+docs/search.json
+  s_57c96b263d1cd9::t_d17d5632cfb06a 3-8
+  s_57c96b263d1cd9::t_ee0e3fe4b4f3c2 2
+styles.css
+  s_57c96b263d1cd9::t_23b1619c38691c 161-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "93d89caf4b0f8d630dbdae2c61770791ea62aafe",
+  "prompts": {},
+  "sessions": {
+    "s_57c96b263d1cd9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a266af-2c19-75c3-bf93-18a58667688c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Sam Nitkin <samuel.nitkin@gmail.com>"
+    }
+  }
+}
